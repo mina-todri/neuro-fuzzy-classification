@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+diabetes.csv
+nn_only.json
+fuzzy_nn.json
+
